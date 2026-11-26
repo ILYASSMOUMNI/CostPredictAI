@@ -1,0 +1,30 @@
+{
+  "job": {
+    "id": 2,
+    "status": "succeeded",
+    "dataset": "b628677e4f4f5132e56dfb1c0ed8d9cbfde00b52713874cef4496606ac2a08ee",
+    "heartbeat": "2026-11-24T15:59:08.192753+00:00",
+    "last_sector": "Production et Distribution d'Electricité",
+    "last_horizon": 6
+  },
+  "model_count": 12,
+  "release": {
+    "name": "ipp-488966dec428-h6",
+    "version": "1",
+    "previous": null,
+    "action": "promotion"
+  },
+  "forecast": {
+    "sector": "Industries Manufacturières. hors « Cokéfaction et raffinage »",
+    "horizon": 6,
+    "prediction": 117.93192926451388,
+    "lower": 115.98335209357258,
+    "upper": 119.88050643545519,
+    "target_month": "2027-01-01",
+    "origin": "2026-07-01",
+    "model_version": "1",
+    "model": "ipp-488966dec428-h6",
+    "inference_ms": 2571.145549999983,
+    "dataset_version": "b628677e4f4f5132e56dfb1c0ed8d9cbfde00b52713874cef4496606ac2a08ee"
+  }
+}

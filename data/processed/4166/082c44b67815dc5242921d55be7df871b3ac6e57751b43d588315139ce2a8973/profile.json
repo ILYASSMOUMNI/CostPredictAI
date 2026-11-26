@@ -1,0 +1,23 @@
+{
+  "dataset": "4166",
+  "base": 2017,
+  "title": "Indice des prix à la consommation (Mensuel) (Base 100 2017) (Indice)",
+  "dimensions": [
+    "Villes",
+    "Divisions et groupes de produits"
+  ],
+  "months": 116,
+  "first": "2017-01-01",
+  "last": "2026-08-01",
+  "source_rows": 2744,
+  "cells": 318304,
+  "missing": 0,
+  "duplicates": 0,
+  "usable": 318304,
+  "distinct": {
+    "Villes": 19,
+    "Divisions et groupes de produits": 148
+  },
+  "sha256": "082c44b67815dc5242921d55be7df871b3ac6e57751b43d588315139ce2a8973",
+  "absent_months": []
+}

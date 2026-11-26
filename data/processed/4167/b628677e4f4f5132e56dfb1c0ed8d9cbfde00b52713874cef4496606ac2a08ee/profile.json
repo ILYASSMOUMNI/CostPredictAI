@@ -1,0 +1,47 @@
+{
+  "dataset": "4167",
+  "base": 2018,
+  "title": "Indice des prix à la production  (Mensuel) Base 100 2018 (Indice)",
+  "dimensions": [
+    "Secteurs"
+  ],
+  "months": 91,
+  "first": "2019-01-01",
+  "last": "2026-07-01",
+  "source_rows": 4,
+  "cells": 364,
+  "missing": 0,
+  "duplicates": 0,
+  "usable": 364,
+  "distinct": {
+    "Secteurs": 4
+  },
+  "sha256": "b628677e4f4f5132e56dfb1c0ed8d9cbfde00b52713874cef4496606ac2a08ee",
+  "absent_months": [],
+  "sectors": {
+    "Industries Extractives": {
+      "count": 91,
+      "min": 100.0,
+      "max": 100.5,
+      "nunique": 4
+    },
+    "Industries Manufacturières. hors « Cokéfaction et raffinage »": {
+      "count": 91,
+      "min": 99.0,
+      "max": 120.0,
+      "nunique": 29
+    },
+    "Production et Distribution d'Eau": {
+      "count": 91,
+      "min": 100.0,
+      "max": 100.0,
+      "nunique": 1
+    },
+    "Production et Distribution d'Electricité": {
+      "count": 91,
+      "min": 100.0,
+      "max": 100.0,
+      "nunique": 1
+    }
+  }
+}

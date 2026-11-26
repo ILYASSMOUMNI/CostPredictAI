@@ -1,0 +1,9 @@
+.venv
+apps
+mlruns
+__pycache__
+*.db
+.env
+.git
+data/processed
+*.log

@@ -1,0 +1,201 @@
+{
+  "author": "HCP",
+  "author_email": "statguichet@hcp.ma",
+  "available_languages": "[\"fr\", \"ar\"]",
+  "collection_frequency": "mensuel",
+  "creator_user_id": "730b9af5-e7f8-4fed-88fc-1e1edfba8523",
+  "disaggregation_level": "Villes, Divisions et groupes de produits",
+  "geographic_coverage": "Local, National",
+  "id": "7582f4fb-f157-414b-814a-4c1b474b8d87",
+  "is_active": "actif",
+  "isopen": true,
+  "license_id": "odc-odbl",
+  "license_title": "Open Data Commons Open Database License (ODbL)",
+  "license_url": "https://opendefinition.org/licenses/odc-odbl",
+  "maintainer": "SBDS",
+  "maintainer_email": "bds@hcp.ma",
+  "metadata_created": "2026-10-30T10:47:32.472433",
+  "metadata_modified": "2026-10-30T10:55:18.603635",
+  "name": "data_i4166",
+  "notes": "L'indice des prix à la consommation (base 100 : 2017) mesure la variation relative des prix à la consommation d’un panier fixe de produits consommés par les ménages marocains.",
+  "notes_ar": "يقيس الرقم الاستدلالي للأثمان عند الاستهلاك (أساس 100: 2017) التغير النسبي لأثمان الاستهلاك لسلة ثابتة من المنتجات التي تستهلكها الأسر المغربية.",
+  "num_resources": 2,
+  "num_tags": 11,
+  "organization": {
+    "id": "0ebe0358-0132-4306-8775-14ce6d08573d",
+    "name": "haut-commissariat-au-plan",
+    "title": "HCP",
+    "type": "organization",
+    "description": "Données ouvertes du Haut Commissariat au Plan",
+    "image_url": "2021-11-12-223214.146582HCP.png",
+    "created": "2014-08-25T13:35:51.778215",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active",
+    "title_translated": {
+      "fr": "HCP",
+      "ar": "المندوبية السامية للتخطيط"
+    },
+    "description_translated": {
+      "fr": "Données ouvertes du Haut Commissariat au Plan",
+      "ar": "معطيات مفتوحة خاصة بالمندوبية السامية للتخطيط"
+    }
+  },
+  "owner_org": "0ebe0358-0132-4306-8775-14ce6d08573d",
+  "private": false,
+  "state": "active",
+  "storage_format": "XLSX",
+  "tag_string_ar": "الرقم الاستدلالي للأثمان عند الاستهلاك,التضخم,الأثمان,شهري,أساس 2017",
+  "temporal_coverage_end": "2026-08-31",
+  "temporal_coverage_start": "2017-01-01",
+  "title": "Indice des prix à la consommation (Mensuel) (Base 100 2017)",
+  "title_ar": "الرقم الاستدلالي للأثمان عند الاستهلاك (شهري) (أساس 100: 2017)",
+  "type": "dataset",
+  "url": "https://bds.hcp.ma/main/data/I4166",
+  "version": "1.1",
+  "groups": [
+    {
+      "description": "Données ouvertes dans le domaine de l'économie et des finances.",
+      "display_name": "Economie et Finance",
+      "id": "5026f7a6-0fbd-40a3-8463-9f5a10348e68",
+      "image_display_url": "https://data.gov.ma/data/uploads/group/2021-09-26-222616.237312finance.png",
+      "name": "finance",
+      "title": "Economie et Finance"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T10:47:44.987435",
+      "datastore_active": false,
+      "format": "XLSX",
+      "hash": "",
+      "id": "bd692621-d8ba-4463-8d43-e66c3313ae59",
+      "language": "",
+      "last_modified": "2026-10-30T10:47:44.933792",
+      "metadata_modified": "2026-10-30T10:47:45.583712",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "I_I4166_data.xlsx",
+      "package_id": "7582f4fb-f157-414b-814a-4c1b474b8d87",
+      "position": 0,
+      "resource_type": null,
+      "size": 1129742,
+      "state": "active",
+      "url": "https://data.gov.ma/data/dataset/7582f4fb-f157-414b-814a-4c1b474b8d87/resource/bd692621-d8ba-4463-8d43-e66c3313ae59/download/i_i4166_data.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T10:47:45.617194",
+      "datastore_active": false,
+      "format": "XLSX",
+      "hash": "",
+      "id": "28d58149-01a1-4aaa-8886-e74ebe91d072",
+      "language": "",
+      "last_modified": "2026-10-30T10:47:45.550937",
+      "metadata_modified": "2026-10-30T10:55:18.614720",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "I_I4166_metadata.xlsx",
+      "package_id": "7582f4fb-f157-414b-814a-4c1b474b8d87",
+      "position": 1,
+      "resource_type": null,
+      "size": 3685,
+      "state": "active",
+      "url": "https://data.gov.ma/data/dataset/7582f4fb-f157-414b-814a-4c1b474b8d87/resource/28d58149-01a1-4aaa-8886-e74ebe91d072/download/i_i4166_metadata.xlsx",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "IPC",
+      "id": "f8c7af7b-0b25-4396-bd06-0fc57118374c",
+      "name": "IPC",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "base 2017",
+      "id": "9d2de7c9-5722-4acd-a098-e5a74239dbb6",
+      "name": "base 2017",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "indice des prix à la consommation",
+      "id": "fb40f32a-1079-4bb6-8cfe-96b5434ade03",
+      "name": "indice des prix à la consommation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "inflation",
+      "id": "61ca46e1-0b29-4980-9b8b-f7bfb17467fc",
+      "name": "inflation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "mensuel",
+      "id": "51e54a13-d1f1-4851-bb15-697df4547ffd",
+      "name": "mensuel",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "prix",
+      "id": "4502a64d-ff09-4377-bdb3-efdb8378fcba",
+      "name": "prix",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "أساس 2017",
+      "id": "69dd96e2-7ab6-4675-8e2a-42a1b6712043",
+      "name": "أساس 2017",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "الأثمان",
+      "id": "2e26dd22-d8e5-473e-9f19-938fba27e3a4",
+      "name": "الأثمان",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "التضخم",
+      "id": "a1fcab0c-e643-47a6-8a3a-1a056d0157d8",
+      "name": "التضخم",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "الرقم الاستدلالي للأثمان عند الاستهلاك",
+      "id": "95168a05-f867-4f60-88f2-4952024841c9",
+      "name": "الرقم الاستدلالي للأثمان عند الاستهلاك",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "شهري",
+      "id": "a52c74b9-fc8f-4459-b595-b58a99b31a20",
+      "name": "شهري",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "title_translated": {
+    "fr": "Indice des prix à la consommation (Mensuel) (Base 100 2017)",
+    "ar": "الرقم الاستدلالي للأثمان عند الاستهلاك (شهري) (أساس 100: 2017)"
+  },
+  "notes_translated": {
+    "fr": "L'indice des prix à la consommation (base 100 : 2017) mesure la variation relative des prix à la consommation d’un panier fixe de produits consommés par les ménages marocains.",
+    "ar": "يقيس الرقم الاستدلالي للأثمان عند الاستهلاك (أساس 100: 2017) التغير النسبي لأثمان الاستهلاك لسلة ثابتة من المنتجات التي تستهلكها الأسر المغربية."
+  }
+}

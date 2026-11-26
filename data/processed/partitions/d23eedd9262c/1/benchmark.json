@@ -1,0 +1,80 @@
+{
+  "sector": "Production et Distribution d'Electricité",
+  "horizon": 1,
+  "dataset_version": "b628677e4f4f5132e56dfb1c0ed8d9cbfde00b52713874cef4496606ac2a08ee",
+  "winner": "naive",
+  "validation": {
+    "naive": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 0.9317833658618232
+    },
+    "seasonal": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 0.9405749927585324
+    },
+    "ridge": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 2.2079166665207595
+    },
+    "linear": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 1.8332250183448195
+    },
+    "forest": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 3.5420583347634724
+    },
+    "boost": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 2.070849994197488
+    },
+    "xgb": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 9.252491659329584
+    }
+  },
+  "test": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "bias": 0.0,
+    "mape": 0.0,
+    "smape": 0.0
+  },
+  "interval_radius": 0.0,
+  "test_coverage": 1.0,
+  "evaluation_latency_ms": 0.8711917034815997,
+  "train_start": "2020-01-01",
+  "train_end": "2024-07-01",
+  "validation_start": "2024-08-01",
+  "validation_end": "2025-07-01",
+  "test_start": "2025-08-01",
+  "test_end": "2026-07-01"
+}

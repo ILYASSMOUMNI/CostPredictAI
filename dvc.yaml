@@ -1,0 +1,11 @@
+stages:
+  normalize:
+    cmd: python -m ml.pipelines.prepare
+    deps:
+      - ml/ingestion
+      - ml/pipelines/prepare.py
+      - data/reference/resources.json
+      - data/raw
+    outs:
+      - data/processed/4167
+      - data/processed/4166

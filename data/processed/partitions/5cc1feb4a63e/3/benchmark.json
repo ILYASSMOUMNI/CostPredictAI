@@ -1,0 +1,80 @@
+{
+  "sector": "Production et Distribution d'Eau",
+  "horizon": 3,
+  "dataset_version": "b628677e4f4f5132e56dfb1c0ed8d9cbfde00b52713874cef4496606ac2a08ee",
+  "winner": "naive",
+  "validation": {
+    "naive": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 1.0079833446070552
+    },
+    "seasonal": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 0.9642416747131696
+    },
+    "ridge": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 2.5427749981948486
+    },
+    "linear": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 2.3290583436998227
+    },
+    "forest": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 3.8399749901145697
+    },
+    "boost": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 3.2152916925648847
+    },
+    "xgb": {
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "mape": 0.0,
+      "smape": 0.0,
+      "latency_ms": 10.645808331901208
+    }
+  },
+  "test": {
+    "mae": 0.0,
+    "rmse": 0.0,
+    "bias": 0.0,
+    "mape": 0.0,
+    "smape": 0.0
+  },
+  "interval_radius": 0.0,
+  "test_coverage": 1.0,
+  "evaluation_latency_ms": 1.0499749914743006,
+  "train_start": "2020-01-01",
+  "train_end": "2024-03-01",
+  "validation_start": "2024-06-01",
+  "validation_end": "2025-05-01",
+  "test_start": "2025-08-01",
+  "test_end": "2026-07-01"
+}

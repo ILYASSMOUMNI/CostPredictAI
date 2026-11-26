@@ -1,0 +1,1 @@
+Préserver les quatre classeurs sources. Toute donnée de formation provient des paquets CKAN data_i4167 et data_i4166. Conserver les empreintes et la licence. Préserver les partitions temporelles et les frontières entre organisations. Documenter les vérifications dans IMPLEMENTATION_STATUS.md.
